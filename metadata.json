@@ -1,0 +1,5 @@
+{
+  "name": "3D Terrain Visualizer",
+  "description": "Upload GeoTIFF files with satellite imagery and elevation data to generate interactive 3D terrain visualizations.",
+  "requestFramePermissions": []
+}
